@@ -5,6 +5,7 @@
 * Organizations
   * [Get an Organization](#get-an-organization)
     * [by ID](#organization-by-id)
+    * [by Organizer ID](#by-organizer-id)
     * [by Location](#organization-by-location)
     * [all organizations](#get-all-organizations)
   * [Creating an Organization](#creating-an-organization)
@@ -38,6 +39,35 @@ Success Response:
   },
   "dateCreated": "2016-12-11T06:57:47"
 }
+```
+
+####By Organizer Id
+
+Get information about an organization(s) organized by a user with a specific ID.
+
+`GET http://localhost:5000/organization/organizerId?=b00c39d1-314c-46f5-9b9f-f875b289bf32`
+
+Success Response:
+
+```json
+[
+  {
+    "organizationId": 1,
+    "name": "Nashville Software School",
+    "description": "Nashville Software School (NSS) is a place where a person with aptitude, motivation, passion, and commitment can learn the craft of software development.",
+    "city": "Nashville",
+    "state": "TN",
+    "isActive": true,
+    "organizer": {
+      "firstName": "Steve",
+      "lastName": "Steverson",
+      "city": "Nashville",
+      "state": "TN",
+      "id": "b00c39d1-314c-46f5-9b9f-f875b289bf32"
+    },
+    "dateCreated": "2016-12-11T06:57:47"
+  }
+]
 ```
 
 ####By Location
