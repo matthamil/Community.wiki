@@ -2,8 +2,10 @@
 
 ## Table of Contents
 
-* [Creating an Organization](#creating-an-organization)
-* [Editing an Organization](#editing-an-organization)
+* Organizations
+  * [Creating an Organization](#creating-an-organization)
+  * [Editing an Organization](#editing-an-organization)
+  * [Deleting an Organization](#deleting-an-organization)
 
 ## Creating an Organization
 
@@ -82,6 +84,25 @@ Success Response:
   "dateCreated": "2016-12-10T22:48:47"
 }
 ```
+
+Error Response:
+
+```json
+{
+  "error": "Can't find organization with id 3 organized by user Matt Hamil with user id cd377dd3-f75e-4ad9-b35c-9aba57a76878.",
+  "statusCode": "400"
+}
+```
+
+## Deleting an Organization
+
+Deletes an existing organization created by the logged in user as the organizer.
+
+`DELTE http://localhost:5000/organization/delete/2`
+
+Success Response:
+
+Status Code 204 No Content
 
 Error Response:
 
