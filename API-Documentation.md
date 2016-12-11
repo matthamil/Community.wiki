@@ -5,7 +5,7 @@
 * Organizations
   * [Get an Organization](#get-an-organization)
     * [by ID](#organization-by-id)
-    * [by Location)(#organization-by-location)
+    * [by Location](#organization-by-location)
     * [all organizations](#get-all-organizations)
   * [Creating an Organization](#creating-an-organization)
   * [Editing an Organization](#editing-an-organization)
@@ -39,6 +39,105 @@ Success Response:
   "dateCreated": "2016-12-11T06:57:47"
 }
 ```
+
+####By Location
+
+Get information about organization(s) in a specific location. Search by city, state, or both.
+
+`GET http://localhost:5000/organization/location?city=Nashville`
+
+or
+
+`GET http://localhost:5000/organization/location?state=TN`
+
+or
+
+`GET http://localhost:5000/organization/location?city=Nashville&state=TN`
+
+Success Response:
+
+```json
+[
+  {
+    "organizationId": 1,
+    "name": "Nashville Software School",
+    "description": "Nashville Software School (NSS) is a place where a person with aptitude, motivation, passion, and commitment can learn the craft of software development.",
+    "city": "Nashville",
+    "state": "TN",
+    "isActive": true,
+    "organizer": {
+      "firstName": "Steve",
+      "lastName": "Steverson",
+      "city": "Nashville",
+      "state": "TN",
+      "id": "b00c39d1-314c-46f5-9b9f-f875b289bf32"
+    },
+    "dateCreated": "2016-12-11T06:57:47"
+  }
+]
+```
+
+####All Organizations
+
+This returns all active organizations.
+
+`GET http://localhost:5000/organization/all/`
+
+Success Response:
+
+```json
+[
+  {
+    "organizationId": 1,
+    "name": "Nashville Software School",
+    "description": "Nashville Software School (NSS) is a place where a person with aptitude, motivation, passion, and commitment can learn the craft of software development.",
+    "city": "Nashville",
+    "state": "TN",
+    "isActive": true,
+    "organizer": {
+      "firstName": "Steve",
+      "lastName": "Steverson",
+      "city": "Nashville",
+      "state": "TN",
+      "id": "b00c39d1-314c-46f5-9b9f-f875b289bf32"
+    },
+    "dateCreated": "2016-12-11T06:57:47"
+  },
+  {
+    "organizationId": 2,
+    "name": "Southern Pines Animal Shelter",
+    "description": "Southern Pines Animal Shelter is an open admission shelter, meaning dogs and cats are accepted without regard to health, age, or perceived adoptability.",
+    "city": "Hattiesburg",
+    "state": "MS",
+    "isActive": true,
+    "organizer": {
+      "firstName": "Logan",
+      "lastName": "Slater",
+      "city": "Hattiesburg",
+      "state": "MS",
+      "id": "dc93d72d-9dfa-418c-9179-ae347b6dc193"
+    },
+    "dateCreated": "2016-12-11T06:57:47"
+  },
+  {
+    "organizationId": 3,
+    "name": "Gulf Coast Audiology Association",
+    "description": "Offering free hearing assessments to those in need.",
+    "city": "Gulfport",
+    "state": "MS",
+    "isActive": true,
+    "organizer": {
+      "firstName": "Brian",
+      "lastName": "Baker",
+      "city": "Gulfport",
+      "state": "MS",
+      "id": "95deca07-bea0-4732-a28d-3404e99f05f4"
+    },
+    "dateCreated": "2016-12-11T06:57:47"
+  }
+]
+```
+
 
 ## Creating an Organization
 
