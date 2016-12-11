@@ -102,7 +102,7 @@ Deletes an existing organization created by the logged in user as the organizer.
 
 Success Response:
 
-Status Code 204 No Content
+`Status Code 204 No Content`
 
 Error Response:
 
