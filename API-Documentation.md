@@ -3,9 +3,42 @@
 ## Table of Contents
 
 * Organizations
+  * [Get an Organization](#get-an-organization)
+    * [by ID](#organization-by-id)
+    * [by Location)(#organization-by-location)
+    * [all organizations](#get-all-organizations)
   * [Creating an Organization](#creating-an-organization)
   * [Editing an Organization](#editing-an-organization)
   * [Deleting an Organization](#deleting-an-organization)
+
+## Get an Organization
+
+####Organization by ID
+
+Get information about a specific organization
+
+`GET http://localhost:5000/organization/id?=2`
+
+Success Response:
+
+```json
+{
+  "organizationId": 1,
+  "name": "Nashville Software School",
+  "description": "Nashville Software School (NSS) is a place where a person with aptitude, motivation, passion, and commitment can learn the craft of software development.",
+  "city": "Nashville",
+  "state": "TN",
+  "isActive": true,
+  "organizer": {
+    "firstName": "Steve",
+    "lastName": "Steverson",
+    "city": "Nashville",
+    "state": "TN",
+    "id": "b00c39d1-314c-46f5-9b9f-f875b289bf32"
+  },
+  "dateCreated": "2016-12-11T06:57:47"
+}
+```
 
 ## Creating an Organization
 
