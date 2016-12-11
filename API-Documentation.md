@@ -3,7 +3,7 @@
 ## Table of Contents
 
 * [Creating an Organization](#creating-an-organization)
-* Editing an Organization(#editing-an-organization)
+* [Editing an Organization](#editing-an-organization)
 
 ## Creating an Organization
 
