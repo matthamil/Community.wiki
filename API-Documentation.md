@@ -11,6 +11,16 @@
   * [Creating an Organization](#creating-an-organization)
   * [Editing an Organization](#editing-an-organization)
   * [Deleting an Organization](#deleting-an-organization)
+* Events
+  * [Get an Event](#get-an-event)
+    * [by ID](#event-by-id)
+    * [by Organization ID](#by-organization-id)
+    * [by Location](#event-by-location)
+    * [all events](#get-all-events)
+  * [Creating an Event](#creating-an-organization)
+  * [Editing an Event](#editing-an-organization)
+  * [Deleting an Event](#deleting-an-organization)
+
 
 ## Get an Organization
 
@@ -272,5 +282,94 @@ Error Response:
 {
   "error": "Can't find organization with id 3 organized by user Matt Hamil with user id cd377dd3-f75e-4ad9-b35c-9aba57a76878.",
   "statusCode": "400"
+}
+```
+
+## Get an Event
+
+####Event by Id
+
+Get a single event by event ID
+
+`GET http://localhost:5000/event/id?=2`
+
+Success Response:
+
+```json
+{
+  "eventId": 2,
+  "organization": {
+    "organizationId": 1,
+    "name": "Nashville Software School",
+    "description": "Nashville Software School (NSS) is a place where a person with aptitude, motivation, passion, and commitment can learn the craft of software development.",
+    "city": "Nashville",
+    "state": "TN",
+    "isActive": true,
+    "organizer": {
+      "firstName": "Steve",
+      "lastName": "Steverson",
+      "city": "Nashville",
+      "state": "TN",
+      "id": "c901c519-36f1-48da-a39e-411cc4faddd8"
+    },
+    "dateCreated": "2016-12-11T19:31:53"
+  },
+  "name": "Highway Cleanup",
+  "address": "500 Interstate Blvd S",
+  "city": "Nashville",
+  "state": "TN",
+  "zipCode": "37210",
+  "date": "2016-12-15T00:00:00",
+  "startTime": "2016-12-15T05:00:00",
+  "endTime": "2016-12-15T08:00:00",
+  "description": "Cleaning up the community",
+  "eventMembers": [
+    {
+      "eventMemberId": 3,
+      "volunteer": {
+        "firstName": "Matt",
+        "lastName": "Hamil",
+        "city": "Nashville",
+        "state": "TN",
+        "id": "d02b13e9-14cb-46cb-9023-d3ca837e3520"
+      },
+      "jobTitle": "Street Cleaner",
+      "description": "Duties include wearing a bright orange vest and cleaning the side of the road.",
+      "startTime": "2016-12-15T05:00:00",
+      "endTime": "2016-12-15T08:00:00",
+      "chatMuted": false,
+      "attendeePoints": 250
+    },
+    {
+      "eventMemberId": 4,
+      "volunteer": null,
+      "jobTitle": "Street Cleaner",
+      "description": "Duties include wearing a bright orange vest and cleaning the side of the road.",
+      "startTime": "2016-12-15T05:00:00",
+      "endTime": "2016-12-15T08:00:00",
+      "chatMuted": false,
+      "attendeePoints": 250
+    },
+    {
+      "eventMemberId": 5,
+      "volunteer": null,
+      "jobTitle": "Street Cleaner",
+      "description": "Duties include wearing a bright orange vest and cleaning the side of the road.",
+      "startTime": "2016-12-15T05:00:00",
+      "endTime": "2016-12-15T08:00:00",
+      "chatMuted": false,
+      "attendeePoints": 250
+    },
+    {
+      "eventMemberId": 6,
+      "volunteer": null,
+      "jobTitle": "Street Cleaner",
+      "description": "Duties include wearing a bright orange vest and cleaning the side of the road.",
+      "startTime": "2016-12-15T05:00:00",
+      "endTime": "2016-12-15T08:00:00",
+      "chatMuted": false,
+      "attendeePoints": 250
+    }
+  ]
 }
 ```
